@@ -11,7 +11,7 @@ All features have been successfully implemented and documented.
 - Database: MySQL
 - Authentication: JWT (access + refresh tokens)
 
-## 🎯 What You Requested
+## 🎯 Requirements
 
 ✅ **Practitioner Registration Page**
 - Terms and conditions section
@@ -26,7 +26,7 @@ All features have been successfully implemented and documented.
 
 ---
 
-## 📦 What You're Getting
+## 📦 Implemented
 
 ### Code Implementation (Ready to Deploy)
 - ✅ 5 new backend files (Java)
