@@ -5,6 +5,11 @@
 All features have been successfully implemented and documented.
 
 ---
+## Teck Stack
+Frontend: React.js + Tailwind CSS 
+Backend: Spring Boot (Java)
+Database: MySQL
+Authentication: JWT (access + refresh tokens)
 
 ## 🎯 What You Requested
 
