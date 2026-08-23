@@ -422,3 +422,6 @@ Everything is ready. Pick a documentation file from above and get started!
 **Thank you for using this implementation!** 🌿
 
 Start with [DOCUMENTATION_INDEX.md](DOCUMENTATION_INDEX.md) for navigation.
+=======
+# Wellness-Market-Therapy-Health-Services-Platform-
+>>>>>>> 5dc21368613e659b73c66b7275cf22a7903194b0
